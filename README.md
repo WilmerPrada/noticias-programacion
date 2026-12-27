@@ -14,7 +14,7 @@ Publicaciones periódicas sobre novedades del mundo de la programación, con foc
 
 Cinco informaciones útiles cada día de informática, programación y ciberseguridad, con consejos prácticos aplicables.
 
-- [27 de diciembre de 2026](informacion-diaria/2026-12-27.md) — Copias de seguridad 3-2-1, SSD, entornos virtuales en Python, commits en Git y verificación en dos pasos.
+- [27 de diciembre de 2026](informacion-diaria/2026-12-27.md) — Copias de seguridad 3-2-1, SSD, entornos virtuales en Python, const y let en JavaScript y verificación en dos pasos.
 
 ---
 
