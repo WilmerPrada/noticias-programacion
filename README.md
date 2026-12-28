@@ -1,21 +1,25 @@
-# Noticias de programación
+[🌐 Traducir al español](https://translate.google.com/translate?sl=en&tl=es&u=https://github.com/WilmerPrada/noticias-programacion/blob/main/README.md)
 
-**Wilmer Prada** · Desarrollador Python · Backend y full stack · Madrid
+# Programming News
 
-Publicaciones periódicas sobre novedades del mundo de la programación, con foco en **Python** (versiones, Flask, FastAPI y librerías) y también JavaScript/web, inteligencia artificial para programadores y herramientas de desarrollo. Cada noticia lleva resumen propio, por qué importa y enlace a la fuente original.
+**Wilmer Prada** · Python Developer · Backend & Full Stack · Madrid
 
-## Ediciones
+Daily publications on programming news and daily information about computing, programming in several languages (Python, JavaScript/TypeScript, Java, C#, PHP, Go, Rust, Kotlin, Swift, SQL), AI for programmers, databases, developer tools, and cybersecurity. Every story includes its own summary, why it matters, context, and a link to the original source. No images — just complete, verifiable content.
+
+## News Editions
 
 ### 2026
 
-- [27 de diciembre de 2026](2026/2026-12-27.md) — FastAPI acelera su enrutado, alerta de seguridad en PyPI, Python 3.15.3, Bun 1.5 y más.
+- [December 28, 2026](2026/2026-12-28.md) — Rust 1.101 and Ruby 4.1, high-severity `ws` flaws in Node.js/NestJS, Python 3.16.0 alpha 3 and the `??` operator, Go 1.28 RC1, JDK 28 feature freeze, a critical xmlseclibs flaw, and more.
+- [December 27, 2026](2026/2026-12-27.md) — FastAPI speeds up its routing, a PyPI security alert, Python 3.15.3, Bun 1.5, and more.
 
-## Información diaria
+## Daily Information
 
-Cinco informaciones útiles cada día de informática, programación y ciberseguridad, con consejos prácticos aplicables.
+Ten long, complete pieces of daily information on general computing, programming (rotating languages), and cybersecurity, with practical examples, common mistakes, checklists, and links to official documentation.
 
-- [27 de diciembre de 2026](informacion-diaria/2026-12-27.md) — Copias de seguridad 3-2-1, SSD, entornos virtuales en Python, const y let en JavaScript y verificación en dos pasos.
+- [December 28, 2026](informacion-diaria/2026-12-28.md) — How DNS works, processes and threads, the TLS handshake, Python type hints with dataclasses, JavaScript async/await, Java records, Go goroutines and channels, SQL indexes with EXPLAIN, password hashing with Argon2/bcrypt, and preventing XSS.
+- [December 27, 2026](informacion-diaria/2026-12-27.md) — 3-2-1 backups, SSDs, Python virtual environments, `const` and `let` in JavaScript, and two-step verification.
 
 ---
 
-© 2026 Wilmer Prada. Todos los derechos reservados.
+© 2026 Wilmer Prada. All rights reserved.
