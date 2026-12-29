@@ -4,12 +4,24 @@
 
 **Wilmer Prada** · Python Developer · Backend & Full Stack · Madrid
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-important?style=flat)
+![Daily](https://img.shields.io/badge/Updated-daily-success?style=flat)
+
 Daily publications on programming news and daily information about computing, programming in several languages (Python, JavaScript/TypeScript, Java, C#, PHP, Go, Rust, Kotlin, Swift, SQL), AI for programmers, databases, developer tools, and cybersecurity. Every story includes its own summary, why it matters, context, and a link to the original source. No images — just complete, verifiable content.
+
+**Keywords:** programming news, Python, JavaScript, TypeScript, Java, C#, PHP, Go, Rust, Kotlin, Swift, SQL, AI for programmers, databases, developer tools, cybersecurity, daily information, software development.
 
 ## News Editions
 
 ### 2026
 
+- [December 29, 2026](2026/2026-12-29.md) — FastAPI builds an MCP server into your app, OpenSSH 10.7 security fixes, the Ansible Galaxy breach targeting GitHub tokens, PaperCut zero-day patches, Qwen Code and AutoGPT interoperability, OpenAI Agents SDK skills and plugins, and Asahi Linux on M5 Macs.
 - [December 28, 2026](2026/2026-12-28.md) — Rust 1.101 and Ruby 4.1, high-severity `ws` flaws in Node.js/NestJS, Python 3.16.0 alpha 3 and the `??` operator, Go 1.28 RC1, JDK 28 feature freeze, a critical xmlseclibs flaw, and more.
 - [December 27, 2026](2026/2026-12-27.md) — FastAPI speeds up its routing, a PyPI security alert, Python 3.15.3, Bun 1.5, and more.
 
@@ -17,8 +29,15 @@ Daily publications on programming news and daily information about computing, pr
 
 Ten long, complete pieces of daily information on general computing, programming (rotating languages), and cybersecurity, with practical examples, common mistakes, checklists, and links to official documentation.
 
+- [December 29, 2026](informacion-diaria/2026-12-29.md) — HTTP caching, containers vs virtual machines, how Git stores objects, Python generators, TypeScript discriminated unions, PHP enums, Rust ownership, C# LINQ deferred execution, supply-chain security, and OAuth 2.0 with PKCE.
 - [December 28, 2026](informacion-diaria/2026-12-28.md) — How DNS works, processes and threads, the TLS handshake, Python type hints with dataclasses, JavaScript async/await, Java records, Go goroutines and channels, SQL indexes with EXPLAIN, password hashing with Argon2/bcrypt, and preventing XSS.
 - [December 27, 2026](informacion-diaria/2026-12-27.md) — 3-2-1 backups, SSDs, Python virtual environments, `const` and `let` in JavaScript, and two-step verification.
+
+## About the author
+
+- GitHub profile: [WilmerPrada](https://github.com/WilmerPrada)
+- Portfolio: [wilmerprada.github.io](https://wilmerprada.github.io/)
+- LinkedIn: [linkedin.com/in/wilmer-prada](https://www.linkedin.com/in/wilmer-prada)
 
 ---
 
