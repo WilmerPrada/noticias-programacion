@@ -21,6 +21,7 @@ Daily publications on programming news and daily information about computing, pr
 
 ### 2026
 
+- [December 31, 2026](2026/2026-12-31.md) — Node.js 27 alpha 6, 52 malicious PyPI packages, OpenAI Python SDK 3.77.0, Qwen Code 0.35.1 permission defaults, ConfusedTCP Linux kernel flaw, CISA KEV additions, and the Livewire RCE fix.
 - [December 29, 2026](2026/2026-12-29.md) — FastAPI builds an MCP server into your app, OpenSSH 10.7 security fixes, the Ansible Galaxy breach targeting GitHub tokens, PaperCut zero-day patches, Qwen Code and AutoGPT interoperability, OpenAI Agents SDK skills and plugins, and Asahi Linux on M5 Macs.
 - [December 28, 2026](2026/2026-12-28.md) — Rust 1.101 and Ruby 4.1, high-severity `ws` flaws in Node.js/NestJS, Python 3.16.0 alpha 3 and the `??` operator, Go 1.28 RC1, JDK 28 feature freeze, a critical xmlseclibs flaw, and more.
 - [December 27, 2026](2026/2026-12-27.md) — FastAPI speeds up its routing, a PyPI security alert, Python 3.15.3, Bun 1.5, and more.
@@ -29,6 +30,7 @@ Daily publications on programming news and daily information about computing, pr
 
 Ten long, complete pieces of daily information on general computing, programming (rotating languages), and cybersecurity, with practical examples, common mistakes, checklists, and links to official documentation.
 
+- [December 31, 2026](informacion-diaria/2026-12-31.md) — How NAT works, CPU caches and data locality, Python context managers, JavaScript closures, Go context, SQL transactions and isolation, Kotlin null safety, IPv6 addresses, API rate limiting, and secrets management in CI/CD.
 - [December 29, 2026](informacion-diaria/2026-12-29.md) — HTTP caching, containers vs virtual machines, how Git stores objects, Python generators, TypeScript discriminated unions, PHP enums, Rust ownership, C# LINQ deferred execution, supply-chain security, and OAuth 2.0 with PKCE.
 - [December 28, 2026](informacion-diaria/2026-12-28.md) — How DNS works, processes and threads, the TLS handshake, Python type hints with dataclasses, JavaScript async/await, Java records, Go goroutines and channels, SQL indexes with EXPLAIN, password hashing with Argon2/bcrypt, and preventing XSS.
 - [December 27, 2026](informacion-diaria/2026-12-27.md) — 3-2-1 backups, SSDs, Python virtual environments, `const` and `let` in JavaScript, and two-step verification.
@@ -41,4 +43,4 @@ Ten long, complete pieces of daily information on general computing, programming
 
 ---
 
-© 2026 Wilmer Prada. All rights reserved.
+© Wilmer Prada. All rights reserved.
