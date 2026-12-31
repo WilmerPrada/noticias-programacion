@@ -30,6 +30,7 @@ Daily publications on programming news and daily information about computing, pr
 
 Ten long, complete pieces of daily information on general computing, programming (rotating languages), and cybersecurity, with practical examples, common mistakes, checklists, and links to official documentation.
 
+- [December 31, 2026 — Part 2, afternoon edition](informacion-diaria/2026-12-31-part-2.md) — Critical rendering path, virtual memory and paging, Python decorators, the JavaScript event loop, TypeScript generics, Rust lifetimes, SQL window functions, Go interfaces, Docker multi-stage builds, and CORS/JWT pitfalls, plus a verified news check (glibc flaw, Apache Software Foundation breach).
 - [December 31, 2026](informacion-diaria/2026-12-31.md) — How NAT works, CPU caches and data locality, Python context managers, JavaScript closures, Go context, SQL transactions and isolation, Kotlin null safety, IPv6 addresses, API rate limiting, and secrets management in CI/CD.
 - [December 29, 2026](informacion-diaria/2026-12-29.md) — HTTP caching, containers vs virtual machines, how Git stores objects, Python generators, TypeScript discriminated unions, PHP enums, Rust ownership, C# LINQ deferred execution, supply-chain security, and OAuth 2.0 with PKCE.
 - [December 28, 2026](informacion-diaria/2026-12-28.md) — How DNS works, processes and threads, the TLS handshake, Python type hints with dataclasses, JavaScript async/await, Java records, Go goroutines and channels, SQL indexes with EXPLAIN, password hashing with Argon2/bcrypt, and preventing XSS.
